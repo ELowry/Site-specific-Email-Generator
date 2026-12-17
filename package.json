@@ -1,6 +1,6 @@
 {
 	"name": "site-specific-email-generator",
-	"version": "1.2.0",
+	"version": "1.2.1",
 	"main": "src/background.js",
 	"type": "module",
 	"scripts": {
